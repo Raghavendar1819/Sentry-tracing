@@ -1,0 +1,29 @@
+{
+  "SITE001": {
+    "site_id": "SITE001",
+    "region": "Hyderabad",
+    "latency_ms": 350,
+    "packet_loss_percent": 8.5,
+    "cpu_utilization_percent": 92,
+    "network_utilization_percent": 96,
+    "status": "DEGRADED"
+  },
+  "SITE002": {
+    "site_id": "SITE002",
+    "region": "Bangalore",
+    "latency_ms": 45,
+    "packet_loss_percent": 0.2,
+    "cpu_utilization_percent": 35,
+    "network_utilization_percent": 42,
+    "status": "HEALTHY"
+  },
+  "SITE003": {
+    "site_id": "SITE003",
+    "region": "Chennai",
+    "latency_ms": 210,
+    "packet_loss_percent": 4.5,
+    "cpu_utilization_percent": 78,
+    "network_utilization_percent": 88,
+    "status": "DEGRADED"
+  }
+}

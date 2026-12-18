@@ -1,0 +1,6 @@
+SOP: Network Congestion Troubleshooting
+Problem: High network latency caused by network congestion.
+Symptoms: High network utilization, increased packet loss, high response times, degraded performance.
+Investigation: Check utilization; identify affected sites; compare current and historical values; determine whether congestion is isolated or widespread.
+Recommended actions: Investigate traffic distribution; check bandwidth availability; review configuration; escalate persistent congestion to network operations.
+Expected result: Network utilization returns to acceptable levels and latency improves.

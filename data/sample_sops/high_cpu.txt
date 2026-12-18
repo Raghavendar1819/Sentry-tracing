@@ -1,0 +1,6 @@
+SOP: High CPU Utilization Troubleshooting
+Problem: High CPU utilization on network infrastructure.
+Symptoms: CPU utilization above 85 percent, increased processing delays, possible packet loss.
+Investigation: Inspect CPU utilization; identify resource-intensive processes; check recent configuration changes; review infrastructure health.
+Recommended actions: Investigate abnormal processes; check resource allocation; escalate if utilization remains high.
+Expected result: CPU utilization returns to normal operating levels.
